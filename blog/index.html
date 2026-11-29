@@ -5,10 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blog z praxe – Jozef Krško</title>
   <meta name="description" content="Čo som sa naučil a spravil počas odbornej praxe v Unite.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="site">
+  <header class="site-head">
     <div class="wrap">
       <a class="name" href="/">Jozef Krško</a>
       <nav>
@@ -19,30 +22,30 @@
   </header>
 
   <main class="wrap">
-    <h1>Blog z praxe</h1>
-    <p class="lead">Výstupy z odbornej praxe v Unite – čo som robil, na čom som sa zasekol a čo som sa naučil.</p>
+    <h1 class="page-title">Blog z praxe</h1>
+    <p class="page-lead">Čo som počas praxe v Unite robil, na čom som sa zasekol a čo som sa naučil. Najnovšie hore.</p>
 
-    <ul class="posts">
-      <li>
+    <ol class="timeline">
+      <li class="latest">
+        <time>november 2026</time>
         <a href="/blog/prvy-tyzden-rozpiska/">Môj prvý týždeň s testovaním Rozpisky</a>
-        <div class="meta">november 2026</div>
         <p>Ako som testoval aplikáciu z pohľadu managera aj člena skupiny a ako píšem hlásenia chýb.</p>
       </li>
       <li>
+        <time>november 2026</time>
         <a href="/blog/audit-webov/">Čo som sa naučil z auditu webov</a>
-        <div class="meta">november 2026</div>
         <p>Na čo sa pri audite webu pozerať a aké chyby sa opakujú najčastejšie.</p>
       </li>
       <li>
+        <time datetime="2026-11-16">16. novembra 2026</time>
         <a href="/blog/git-a-vercel/">Ako som si nastavil git, GitHub a Vercel</a>
-        <div class="meta">16. novembra 2026</div>
-        <p>Od prázdneho priečinka po verejnú stránku – a na čom som sa zasekol.</p>
+        <p>Od prázdneho priečinka po verejnú stránku a na čom som sa zasekol.</p>
       </li>
-    </ul>
+    </ol>
   </main>
 
-  <footer>
-    <div class="wrap">© 2026 Jozef Krško</div>
+  <footer class="site-foot">
+    <div class="wrap"><span>© 2026 Jozef Krško</span></div>
   </footer>
 </body>
 </html>

@@ -28,4 +28,5 @@ Jozef sa chce naučiť pracovať s gitom, GitHubom, vetvami a pull requestmi. Pr
 ## Prostredie
 
 - Windows, git 2.45. `gh` (GitHub CLI) ani Node.js nie sú nainštalované.
-- Lokálny náhľad: `python -m http.server 8000` (konfigurácia „web“ v `.claude/launch.json`).
+- Python sa spúšťa cez `py` (príkaz `python` vedie len na Microsoft Store).
+- Lokálny náhľad: `py -3 -m http.server 8000` (konfigurácia „web“ v `.claude/launch.json`).
