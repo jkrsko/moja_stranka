@@ -138,8 +138,12 @@ main { padding: 24px 0 80px; }
   width: 19px; height: 19px; border-radius: 50%;
   background: var(--paper); border: 3px solid var(--cobalt);
 }
-/* plná bodka = najnovší článok */
-.timeline li.latest::before { background: var(--cobalt); }
+/* bodka sa vyplní, keď je kurzor na nadpise článku (alebo naň prejdeš klávesnicou) */
+.timeline li:has(a:hover)::before,
+.timeline li:has(a:focus-visible)::before { background: var(--cobalt); }
+@media (prefers-reduced-motion: no-preference) {
+  .timeline li::before { transition: background-color 0.2s ease; }
+}
 .timeline time { display: block; font: 500 0.95rem var(--display); color: var(--muted); }
 .timeline a { font: 700 1.35rem/1.25 var(--display); text-decoration: none; }
 .timeline a:hover { text-decoration: underline; text-decoration-color: var(--cobalt); }
