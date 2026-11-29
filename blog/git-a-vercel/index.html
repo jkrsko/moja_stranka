@@ -9,11 +9,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-head">
     <div class="wrap">
-      <a class="name" href="/">Jozef Krško</a>
+      <a class="name" href="/"><img class="logo" src="/logo.svg" alt="Jozef Krško – úvod" width="40" height="32"></a>
       <nav>
         <a href="/">Profil</a>
         <a href="/blog/">Blog</a>
@@ -50,8 +51,8 @@ git push -u origin blog</code></pre>
       <h2>Na čom som sa zasekol</h2>
       <ul>
         <li>V počítači mi chýbali nástroje, s ktorými som počítal – nemal som nainštalovaný <code>gh</code> (GitHub CLI) ani Node.js. Preto som stránku spravil ako čisté HTML a CSS, ktoré nepotrebujú žiadny build.</li>
-        <li><span class="todo">DOPLŇ: čo ťa zdržalo pri zakladaní GitHub účtu, pri prvom pushi (prihlasovanie, token…) a pri prepájaní Vercelu.</span></li>
-      </ul>
+        <li>Repozitár na GitHube som pri zakladaní nevytvoril prázdny – GitHub doň pridal súbor README. Moja história v počítači a tá na GitHube sa preto líšili a bežný push by neprešiel. Keďže v repozitári nebolo nič dôležité, prepísal som ho príkazom <code>git push --force</code>. Naučil som sa, že force push je v poriadku len vtedy, keď presne viem, čo prepisujem – v tíme sa na hlavnú vetvu nerobí nikdy.</li>
+        <li>Účet na Verceli som si najprv založil cez e-mail, nie cez GitHub. Prepojenie som potom robil dodatočne: pri importe projektu som Vercelu na GitHube nainštaloval jeho aplikáciu, vďaka ktorej sa dozvie o každom pushi a stránku sám nasadí.</li>      </ul>
 
       <h2>Čo si z toho beriem</h2>
       <ul>

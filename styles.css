@@ -59,12 +59,20 @@ a:hover { color: var(--cobalt); }
 h1, h2, h3 { font-family: var(--display); line-height: 1.15; letter-spacing: -0.01em; }
 
 /* ---------- hlavička ---------- */
-.site-head { padding: 22px 0; }
-.site-head .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+/* menu ostáva pri scrollovaní hore */
+.site-head {
+  position: sticky; top: 0; z-index: 10;
+  padding: 14px 0;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.site-head .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
 .site-head .name {
+  display: inline-flex; align-items: center; gap: 10px;
   font: 700 1.05rem var(--display);
   text-decoration: none;
 }
+.site-head .logo { display: block; width: 40px; height: 32px; }
 .site-head nav { display: flex; gap: 22px; font: 500 1rem var(--display); }
 .site-head nav a { text-decoration: none; color: var(--muted); padding-bottom: 2px; }
 .site-head nav a:hover { color: var(--ink); }
