@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ako som si nastavil git, GitHub a Vercel – Jozef Krško</title>
+  <meta name="description" content="Od prázdneho priečinka po verejnú stránku: git, GitHub, pull request a Vercel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="/"><img class="logo" src="/logo.svg" alt="Jozef Krško – úvod" width="40" height="32"></a>
+      <nav>
+        <a href="/">Profil</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Ako som si nastavil git, GitHub a Vercel</h1>
+      <p class="byline">16. novembra 2026, prax v Unite</p>
+
+      <p>Druhé zadanie na praxi znelo jednoducho: vlastná stránka s blogom, uložená na GitHube a nasadená cez Vercel. Cieľom nebolo naučiť sa programovať, ale naučiť sa pracovať tak, ako sa pracuje v tíme – v malých krokoch, s históriou zmien a s kontrolou pred zlúčením.</p>
+
+      <h2>Čo je čo</h2>
+      <ul>
+        <li><strong>git</strong> – nástroj v počítači, ktorý si pamätá každú uloženú verziu projektu (commit).</li>
+        <li><strong>GitHub</strong> – web, kde je repozitár uložený online a kde sa robia pull requesty.</li>
+        <li><strong>Vercel</strong> – služba, ktorá si stránku z GitHubu zoberie a zverejní ju na adrese. Po každom pushi ju nasadí znova sama.</li>
+      </ul>
+
+      <h2>Postup</h2>
+      <p>Stránku som nepísal ručne. Opísal som AI asistentovi (Claude Code), čo má na stránke byť – profil, blog, tri články – a výsledok som kontroloval v prehliadači.</p>
+      <p>Prvý commit obsahoval len profil. Blog som robil v samostatnej vetve, aby som ho do hlavnej vetvy dostal cez pull request:</p>
+<pre><code>git init -b main
+git add .
+git commit -m "Profilová stránka"
+git switch -c blog
+# ... úpravy blogu ...
+git commit -m "Blog s tromi článkami"
+git push -u origin blog</code></pre>
+      <p>Na GitHube som potom otvoril pull request z vetvy <code>blog</code> do <code>main</code>. Vercel k nemu automaticky vytvoril náhľadovú adresu, takže som videl, ako bude stránka vyzerať, ešte pred zlúčením.</p>
+
+      <h2>Na čom som sa zasekol</h2>
+      <ul>
+        <li>V počítači mi chýbali nástroje, s ktorými som počítal – nemal som nainštalovaný <code>gh</code> (GitHub CLI) ani Node.js. Preto som stránku spravil ako čisté HTML a CSS, ktoré nepotrebujú žiadny build.</li>
+        <li>Repozitár na GitHube som pri zakladaní nevytvoril prázdny – GitHub doň pridal súbor README. Moja história v počítači a tá na GitHube sa preto líšili a bežný push by neprešiel. Keďže v repozitári nebolo nič dôležité, prepísal som ho príkazom <code>git push --force</code>. Naučil som sa, že force push je v poriadku len vtedy, keď presne viem, čo prepisujem – v tíme sa na hlavnú vetvu nerobí nikdy.</li>
+        <li>Účet na Verceli som si najprv založil cez e-mail, nie cez GitHub. Prepojenie som potom robil dodatočne: pri importe projektu som Vercelu na GitHube nainštaloval jeho aplikáciu, vďaka ktorej sa dozvie o každom pushi a stránku sám nasadí.</li>      </ul>
+
+      <h2>Čo si z toho beriem</h2>
+      <ul>
+        <li>Malé commity s jasným popisom sa oveľa ľahšie kontrolujú.</li>
+        <li>Pull request nie je byrokracia – je to miesto, kde si zmenu pozrieš skôr, než ide naostro.</li>
+        <li>Pri práci s AI asistentom je najdôležitejšie presne povedať, čo chcem, a potom výsledok naozaj otvoriť a skontrolovať.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap"><span>© 2026 Jozef Krško</span><a href="/blog/">Späť na blog</a></div>
+  </footer>
+</body>
+</html>

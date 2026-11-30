@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jozef Krško</title>
   <meta name="description" content="Osobná stránka Jozefa Krška, študenta Mediamatiky. Profil a blog z odbornej praxe v Unite.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
 </head>
 <body>
-  <header class="site">
+  <header class="site-head">
     <div class="wrap">
-      <a class="name" href="/">Jozef Krško</a>
+      <a class="name" href="/"><img class="logo" src="/logo.svg" alt="Jozef Krško – úvod" width="40" height="32"></a>
       <nav>
         <a href="/" aria-current="page">Profil</a>
         <a href="/blog/">Blog</a>
@@ -19,38 +23,72 @@
   </header>
 
   <main class="wrap">
-    <h1>Ahoj, som Jozef.</h1>
-    <p class="lead">Študujem Mediamatiku a momentálne som na odbornej praxi v&nbsp;<a href="https://www.unite.sk">Unite</a>. Na tejto stránke zbieram, čo som sa naučil a čo som spravil.</p>
+    <section class="hero">
+      <h1><span><span class="marker">Jozef</span></span><span><span class="marker">Krško</span></span></h1>
+      <p class="lead">Študujem Mediamatiku a som na odbornej praxi v&nbsp;<a href="https://www.unite.sk">Unite</a>. Tu si zapisujem, čo som sa naučil a čo som spravil.</p>
+    </section>
 
-    <h2>Kto som</h2>
-    <p>
-      <span class="todo">DOPLŇ: 2–3 vety o sebe – odkiaľ si, koľko máš rokov / v ktorom ročníku si, čo ťa priviedlo k Mediamatike.</span>
-    </p>
+    <div class="notes">
+      <section class="note">
+        <h2>Kto som</h2>
+        <div><p>Som študent mediamatiky a pochádzam z Považskej Bystrice. K mediamatike ma priviedol záujem o digitálne technológie, kreativitu a možnosti ich vzájomného prepojenia. Rád sa učím nové veci a rozvíjam svoje schopnosti v digitálnom prostredí.</p></div>
+      </section>
 
-    <h2>Čo študujem</h2>
-    <p>Mediamatika, školský rok 2026/27. <span class="todo">DOPLŇ: názov školy a čo ťa v štúdiu baví najviac (grafika, web, video, …).</span></p>
+      <section class="note">
+        <h2>Čo študujem</h2>
+        <div><p>Študujem mediamatiku na Univerzite Komenského v Bratislave.</p></div>
+      </section>
 
-    <h2>Čo ma baví</h2>
-    <p><span class="todo">DOPLŇ: tvoje záujmy. Tip: v počítači máš WebStorm, VirtualBox a Python IDLE – ak ťa baví web, virtualizácia alebo Python, napíš to sem vlastnými slovami.</span></p>
+      <section class="note">
+        <h2>Čo ma baví</h2>
+        <div><p>Vo voľnom čase sa zaujímam o informačné technológie, tvorbu webových stránok a umelú inteligenciu. Baví ma objavovať nové technologické možnosti, pracovať na kreatívnych projektoch a rozvíjať svoje zručnosti.</p></div>
+      </section>
 
-    <h2>Čo sa práve učím</h2>
-    <ul>
-      <li>Prácu s gitom a GitHubom – vetvy, commity, pull requesty.</li>
-      <li>Nasadzovanie stránok cez Vercel.</li>
-      <li>Ako zadávať prácu AI asistentovi a kontrolovať, či výsledok sedí.</li>
-      <li>Testovanie aplikácií a písanie zrozumiteľných hlásení chýb.</li>
-    </ul>
+      <section class="note">
+        <h2>Čo sa práve učím</h2>
+        <div>
+          <ul>
+            <li>Pracovať s gitom a GitHubom: vetvy, commity, pull requesty.</li>
+            <li>Nasadzovať stránky cez Vercel.</li>
+            <li>Zadávať prácu AI asistentovi a kontrolovať, či výsledok sedí.</li>
+            <li>Testovať aplikácie a písať zrozumiteľné hlásenia chýb.</li>
+          </ul>
+        </div>
+      </section>
 
-    <h2>Kontakt a odkazy</h2>
-    <ul class="links">
-      <li><a href="mailto:jozef.krsko@mediamatika.sk">E-mail</a></li>
-      <li><a href="https://github.com/DOPLN-GITHUB-MENO">GitHub</a></li>
-      <li><a href="/blog/">Blog z praxe</a></li>
-    </ul>
+      <section class="note">
+        <h2>Kontakt</h2>
+        <div>
+          <ul class="contact">
+            <li><a href="mailto:jozef.krsko@mediamatika.sk">E-mail</a></li>
+            <li><a href="https://github.com/jkrsko">GitHub</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <h2 class="section-title">Z blogu</h2>
+    <ol class="timeline">
+      <li>
+        <time>november 2026</time>
+        <a href="/blog/audit-webov/">Čo som sa naučil z auditu webov</a>
+      </li>
+      <li>
+        <time datetime="2026-11-16">16. novembra 2026</time>
+        <a href="/blog/git-a-vercel/">Ako som si nastavil git, GitHub a Vercel</a>
+      </li>
+      <li>
+        <time>november 2026</time>
+        <a href="/blog/prvy-tyzden-rozpiska/">Môj prvý týždeň s testovaním Rozpisky</a>
+      </li>
+    </ol>
   </main>
 
-  <footer>
-    <div class="wrap">© 2026 Jozef Krško · Stránka vznikla s pomocou AI asistenta Claude Code.</div>
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Jozef Krško</span>
+      <span>Stránka vznikla s pomocou AI asistenta Claude Code</span>
+    </div>
   </footer>
 </body>
 </html>
