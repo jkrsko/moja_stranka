@@ -9,13 +9,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/menu.js" defer></script>
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-head">
     <div class="wrap">
       <a class="name" href="/"><img class="logo" src="/logo.svg" alt="Jozef Krško – úvod" width="40" height="32"></a>
-      <nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Otvoriť menu"><span class="bars"></span></button>
+      <nav id="menu" aria-label="Hlavné menu">
         <a href="/">Profil</a>
         <a href="/blog/">Blog</a>
       </nav>
