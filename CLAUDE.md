@@ -22,6 +22,8 @@ Jozef sa chce naučiť pracovať s gitom, GitHubom, vetvami a pull requestmi. Pr
 - Commit správy píšeme po slovensky, krátko a výstižne (čo sa zmenilo).
 - Obsah stránky (HTML/CSS) môžeš písať ty. Učíme sa zadávať prácu asistentovi a kontrolovať výsledok,
   programovať sa Jozef učiť nemusí.
+- Pri každej zmene vzhľadu stránky (nová časť, úprava dizajnu) použi skill `frontend-design`
+  z `.claude/skills/frontend-design/` a drž sa existujúcich farieb a písiem v `styles.css`.
 - Texty o Jozefovi a jeho skúsenostiach si nevymýšľaj. Označ ich žltým `<span class="todo">DOPLŇ…</span>`
   a nechaj ich doplniť jeho.
 

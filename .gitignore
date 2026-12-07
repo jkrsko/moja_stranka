@@ -1,4 +1,6 @@
 .vercel
 .DS_Store
 Thumbs.db
-.claude/
+# z .claude ide do gitu len priecinok so skillmi
+.claude/*
+!.claude/skills/
