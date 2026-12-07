@@ -27,6 +27,16 @@ Jozef sa chce naučiť pracovať s gitom, GitHubom, vetvami a pull requestmi. Pr
 - Texty o Jozefovi a jeho skúsenostiach si nevymýšľaj. Označ ich žltým `<span class="todo">DOPLŇ…</span>`
   a nechaj ich doplniť jeho.
 
+## Úlohy z GitHubu
+
+- Úlohy zadáva Michal Stupák ako issues v repozitári `jkrsko/moja_stranka`.
+- Čítaj ich cez MCP server `github` (nastavený v `.mcp.json`). Keď Jozef povie „urob úlohu #N“,
+  najprv si prečítaj issue #N aj s komentármi a povedz mu, čo z neho chápeš.
+- Na každú úlohu jedna vetva a jeden pull request. Do popisu PR patrí `Closes #N`,
+  aby sa issue po zlúčení zavrelo samo.
+- Token na GitHub je v premennej prostredia `GITHUB_PAT` v Jozefovom počítači.
+  Nikdy ho nevypisuj, neukladaj do súborov ani nepýtaj do chatu.
+
 ## Prostredie
 
 - Windows, git 2.45. `gh` (GitHub CLI) ani Node.js nie sú nainštalované.
