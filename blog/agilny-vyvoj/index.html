@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ako funguje agilný vývoj – Jozef Krško</title>
+  <meta name="description" content="Úlohy, stavy TODO, IN PROGRESS a DONE a čo je šprint. Vysvetlené na úlohách z mojej vlastnej stránky.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="/"><img class="logo" src="/logo.svg" alt="Jozef Krško – úvod" width="40" height="32"></a>
+      <nav>
+        <a href="/">Profil</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Ako funguje agilný vývoj</h1>
+      <p class="byline">december 2026, prax v Unite</p>
+
+      <p>Na praxi mi začali chodiť úlohy na GitHube. Michal ich zapisuje ako issues, každá má číslo a stav. Za tým je spôsob práce, ktorý sa volá agilný vývoj. V skratke: robiť malé kúsky práce, často ich ukazovať a podľa spätnej väzby upravovať plán.</p>
+      <p><span class="todo">DOPLŇ: ako si sa o agilnom vývoji prvýkrát dozvedel, napríklad od Michala alebo v škole.</span></p>
+
+      <h2>Práca je rozdelená na úlohy</h2>
+      <p>Nič sa nerobí „len tak“. Každý kus práce je úloha. Na GitHube sa volá issue, inde ticket alebo karta. Úloha má krátky názov, popis, čo treba spraviť, a človeka, ktorý ju robí.</p>
+      <p>Dobrá úloha je dosť malá na to, aby sa dala dokončiť za pár hodín alebo dní. „Spraviť web“ nie je úloha. „Pridať pätičku na stránke“ už áno.</p>
+
+      <h2>Každá úloha má stav</h2>
+      <p>Úlohy sa posúvajú cez stĺpce na tabuli zľava doprava. Takto vyzerali moje úlohy, keď som písal tento článok:</p>
+
+      <div class="board" role="group" aria-label="Tabuľa s mojimi úlohami">
+        <section class="board-col">
+          <h3>TODO</h3>
+          <ul>
+            <li><span class="card-no">#5</span> Použiť skill frontend-design</li>
+            <li><span class="card-no">#6</span> Napojiť vývoj na GitHub cez MCP</li>
+          </ul>
+        </section>
+        <section class="board-col">
+          <h3>IN PROGRESS</h3>
+          <ul>
+            <li><span class="card-no">#4</span> Článok o agilnom vývoji</li>
+          </ul>
+        </section>
+        <section class="board-col">
+          <h3>DONE</h3>
+          <ul>
+            <li><span class="card-no">#3</span> Pridať pätičku</li>
+            <li><span class="card-no">#2</span> Mobilné menu</li>
+          </ul>
+        </section>
+      </div>
+      <p><span class="todo">DOPLŇ: skontroluj, či tabuľa sedí so stavom na GitHube, keď budeš článok zverejňovať.</span></p>
+
+      <ul>
+        <li><strong>TODO</strong> znamená, že úloha čaká a nikto na nej ešte nepracuje.</li>
+        <li><strong>IN PROGRESS</strong> znamená, že na nej niekto práve robí. Je dobré mať rozpracovaných len pár úloh naraz, aby sa veci naozaj dokončovali.</li>
+        <li><strong>DONE</strong> znamená, že úloha je hotová. Tím sa vopred dohodne, čo „hotové“ znamená. U mňa to je, že pull request je zlúčený do <code>main</code> a zmena je na webe.</li>
+      </ul>
+
+      <h3>Ako to súvisí s gitom</h3>
+      <p>Stavy úloh sa krásne prekrývajú s tým, čo robím v gite. Keď začnem úlohu, vytvorím si pre ňu vetvu, napríklad <code>paticka</code>, a úloha je IN PROGRESS. Keď je hotová, otvorím pull request a do popisu napíšem <code>Closes #3</code>. Po zlúčení GitHub úlohu sám zavrie a je DONE.</p>
+
+      <h2>Čo je šprint</h2>
+      <p>Šprint je krátke obdobie s pevnou dĺžkou, zvyčajne jeden alebo dva týždne. Tím si na jeho začiatku vyberie, ktoré úlohy stihne, a na konci ukáže, čo naozaj dokončil. Potom začína ďalší šprint.</p>
+      <ul>
+        <li><strong>Plánovanie</strong> je na začiatku šprintu. Zo zoznamu všetkých úloh (backlog) sa vyberú tie, ktoré sa urobia teraz.</li>
+        <li><strong>Krátke denné stretnutie</strong> (stand-up) trvá pár minút. Každý povie, čo robil, čo bude robiť a či ho niečo brzdí.</li>
+        <li><strong>Ukážka</strong> (review) je na konci. Tím ukáže hotovú prácu a dostane spätnú väzbu.</li>
+        <li><strong>Retrospektíva</strong> je tiež na konci. Tím sa porozpráva, čo fungovalo a čo nabudúce spraviť inak.</li>
+      </ul>
+      <p>Vďaka šprintom sa práca neplánuje na pol roka dopredu. Plán sa každých pár týždňov upraví podľa toho, čo sa ukázalo ako dôležité.</p>
+
+      <h2>Ako to vyzerá u nás v Unite</h2>
+      <p><span class="todo">DOPLŇ: ako dlhý je šprint v Unite, aké stretnutia máte a ako sa ti zadávajú úlohy.</span></p>
+
+      <h2>Čo si z toho beriem</h2>
+      <p><span class="todo">DOPLŇ: 2 až 3 veci, ktoré ti tento spôsob práce dal, alebo čo ťa na ňom prekvapilo.</span></p>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap"><span>© 2026 Jozef Krško</span><a href="/blog/">Späť na blog</a></div>
+  </footer>
+</body>
+</html>
